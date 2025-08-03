@@ -1,0 +1,5 @@
+permission: "group.bot"
+vhost: "test.velo.city"
+simulationDistance: 5
+viewDistance: 5
+debug: true
